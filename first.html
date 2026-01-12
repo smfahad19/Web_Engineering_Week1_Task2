@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form>
+      <table border="2">
+        <tr>
+          <th colspan="2">Name</th>
+          <td>
+            <input type="text" placeholder="Enter Name" />
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Email</th>
+          <td>
+            <input type="email" placeholder="Enter Email" />
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Mobile Number</th>
+          <td>
+            <input type="tel" placeholder="Enter Mobile Number" />
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Arrival Date</th>
+          <td>
+            <input type="date" />
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Room Type</th>
+          <td>
+            <input type="radio" name="roomType" value="single" />
+            <label>Single</label>
+            <input type="radio" name="roomType" value="double" />
+            <label>Double</label>
+            <input type="radio" name="roomType" value="suite" />
+            <label>Presidential Suite</label>
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Preferences</th>
+          <td>
+            <input type="checkbox" value="nonSmoking" />
+            <label>Non Smoking</label>
+            <input type="checkbox" value="internet" />
+            <label>Internet</label>
+            <input type="checkbox" value="firmMattress" />
+            <label>Firm Mattress</label>
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2">Mode of payment</th>
+          <td>
+            <select name="payment">
+              <option value="">Select</option>
+              <option value="credit">Card</option>
+              <option value="cash">Cash</option>
+              <option value="online">Online Payment</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="3" align="center">
+            <input type="submit" value="Submit" />
+          </td>
+        </tr>
+      </table>
+    </form>
+  </body>
+</html>
